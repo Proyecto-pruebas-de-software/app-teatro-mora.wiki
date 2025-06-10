@@ -2,7 +2,7 @@ Usaremos esta wiki para tener un seguimiento para todos los integrantes de qué 
 
 ---
 
-### **Wiki Completa de Requisitos Implementados** (Frontend + Backend)
+### **Requisitos Funcionales y su estado actual** (Frontend + Backend)
 
 | RF  | Requisito                | Implementado | Componente Frontend | Backend | Notas |
 |-----|--------------------------|--------------|---------------------|---------|-------|
